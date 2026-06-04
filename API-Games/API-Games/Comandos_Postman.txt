@@ -1,0 +1,13 @@
+------------POST-----------
+http://127.0.0.1:5000/Games
+---------------------------
+{
+  "titulo": "Fallout New Vegas",
+  "genero": "Ação, RPG e Aventura",
+  "desenvolvedor": "Obisidian Entertainment",
+  "plataforma": "PC, PS3, Xbox 360"
+}
+------------GET------------
+http://127.0.0.1:5000/Games
+http://127.0.0.1:5000/Games/1
+---------------------------
